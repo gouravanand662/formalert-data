@@ -1,0 +1,20 @@
+# Runs scripts/check-dates.js on every change, so a broken dates.json is caught before
+# it reaches students' phones. A red ✗ on a commit or pull request means: don't publish.
+name: Check dates
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/check-dates.js
