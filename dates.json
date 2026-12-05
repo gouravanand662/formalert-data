@@ -1,4 +1,26 @@
 {
   "version": 1,
-  "exams": {}
+  "exams": {
+    "nda": {
+      "cycle": "2027 (I)",
+      "lastDate": "2026-12-22",
+      "examDate": "2027-04-11",
+      "source": "https://upsc.gov.in/examinations/active-exams",
+      "checked": "2026-12-05"
+    },
+    "viteee": {
+      "cycle": "2027",
+      "lastDate": "2027-03-31",
+      "examDate": "2027-04-27",
+      "source": "https://viteee.vit.ac.in/",
+      "checked": "2026-12-05"
+    },
+    "srmjeee": {
+      "cycle": "2027 Phase 1",
+      "lastDate": "2027-04-02",
+      "examDate": "2027-04-17",
+      "source": "https://www.srmist.edu.in/",
+      "checked": "2026-12-05"
+    }
+  }
 }
